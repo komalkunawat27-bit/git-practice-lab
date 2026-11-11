@@ -1,0 +1,2 @@
+This is my Git learning repository.
+I am learning commits and Git history.
